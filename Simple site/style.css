@@ -1,0 +1,46 @@
+body{
+  text-align: center;
+  font-family: cursive;
+}
+
+p{
+  font-size: 5em;
+}
+
+button{
+  font-size: 1.3em;
+  margin: 5px;
+  padding: 10px;
+  border: 1px inset darkblue;
+  border-radius: 10px;
+  background-color: rgb(23, 98, 184);
+  color: white;
+}
+
+button:active{
+  background-color: rgb(12, 12, 139);
+}
+
+.factor{
+  font-size: 1.5em;
+}
+
+#fct{
+  margin: 5px;
+  border: darkblue 1px ridge;
+  border-radius: 5px;
+}
+
+.number{
+  word-break: break-all;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 768px){
+  body{
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+  }
+}
